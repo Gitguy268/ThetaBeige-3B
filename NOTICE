@@ -1,0 +1,8 @@
+ThetaBeige-3B is an independent derivative of Nanbeige/Nanbeige4.3-3B
+(Nanbeige Team, Apache License 2.0). The model uses mixed 4/6-bit MLX
+quantization, modified configuration for native MLX inference, and trained
+RMSNorm scales. Tokenizer files come from the original checkpoint.
+
+The training procedure uses reconstructions produced by
+weightspacelabs/theta-3B (WeightSpace Labs, MIT, see THETA-LICENSE.txt).
+Theta's neural network is not needed for inference.
