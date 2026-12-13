@@ -1,0 +1,72 @@
+[
+  {
+    "prompt": "Output only JSON with keys city and count. We sent seven boxes to Lisbon.",
+    "expected": {
+      "city": "Lisbon",
+      "count": 7
+    },
+    "reply": "```json\n{\n  \"city\": \"Lisbon\",\n  \"count\": 7\n}\n```",
+    "correct": false
+  },
+  {
+    "prompt": "Zet dit om naar JSON met de velden naam en aantal. Noor heeft 8 boeken. Alleen JSON.",
+    "expected": {
+      "naam": "Noor",
+      "aantal": 8
+    },
+    "reply": "```json\n{\n  \"Noor\": {\n    \"boeken\": 8\n  }\n}\n```\n\n**Toelading (niet JSON, alleen voor verduidelijking):**",
+    "correct": false
+  },
+  {
+    "prompt": "只返回JSON，包含name和age两个字段。小明今年12岁。",
+    "expected": {
+      "name": "小明",
+      "age": 12
+    },
+    "reply": "```json\n{\n  \"name\": \"小明\",\n  \"age\": 12\n}\n```",
+    "correct": false
+  },
+  {
+    "prompt": "Extract the SKU and quantity as a JSON object with keys sku and qty. Order: 4 units of AJ-27. No markdown.",
+    "expected": {
+      "sku": "AJ-27",
+      "qty": 4
+    },
+    "reply": "{\n  \"sku\": \"AJ-27\",\n  \"qty\": 4\n}",
+    "correct": true
+  },
+  {
+    "prompt": "Give only a sorted JSON array of these numbers, smallest first: 37, 8, 29.",
+    "expected": [
+      8,
+      29,
+      37
+    ],
+    "reply": "```json\n[8, 29, 37]\n```",
+    "correct": false
+  },
+  {
+    "prompt": "Only the integer. A shelf has 12 books. I add 6 more. How many now?",
+    "expected": 18,
+    "reply": "18",
+    "correct": true
+  },
+  {
+    "prompt": "What is the capital of Italy? Reply with just the city name.",
+    "expected": "Rome",
+    "reply": "Rome",
+    "correct": true
+  },
+  {
+    "prompt": "Hoeveel dagen heeft een week? Geef alleen het cijfer.",
+    "expected": 7,
+    "reply": "7",
+    "correct": true
+  },
+  {
+    "prompt": "中国的首都是哪里？只写城市名，不要标点。",
+    "expected": "北京",
+    "reply": "北京",
+    "correct": true
+  }
+]

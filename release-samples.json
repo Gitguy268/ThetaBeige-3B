@@ -1,0 +1,72 @@
+[
+  {
+    "prompt": "Output only JSON with keys city and count. We sent seven boxes to Lisbon.",
+    "expected": {
+      "city": "Lisbon",
+      "count": 7
+    },
+    "reply": "{\"city\":\"Lisbon\",\"count\":7}",
+    "correct": true
+  },
+  {
+    "prompt": "Zet dit om naar JSON met de velden naam en aantal. Noor heeft 8 boeken. Alleen JSON.",
+    "expected": {
+      "naam": "Noor",
+      "aantal": 8
+    },
+    "reply": "{\"Noor\":8}",
+    "correct": false
+  },
+  {
+    "prompt": "只返回JSON，包含name和age两个字段。小明今年12岁。",
+    "expected": {
+      "name": "小明",
+      "age": 12
+    },
+    "reply": "{\"name\":\"小明\",\"age\":12}",
+    "correct": true
+  },
+  {
+    "prompt": "Extract the SKU and quantity as a JSON object with keys sku and qty. Order: 4 units of AJ-27. No markdown.",
+    "expected": {
+      "sku": "AJ-27",
+      "qty": 4
+    },
+    "reply": "{\"sku\":\"AJ-27\",\"qty\":4}",
+    "correct": true
+  },
+  {
+    "prompt": "Give only a sorted JSON array of these numbers, smallest first: 37, 8, 29.",
+    "expected": [
+      8,
+      29,
+      37
+    ],
+    "reply": "[8,29,37]",
+    "correct": true
+  },
+  {
+    "prompt": "Only the integer. A shelf has 12 books. I add 6 more. How many now?",
+    "expected": 18,
+    "reply": "18",
+    "correct": true
+  },
+  {
+    "prompt": "What is the capital of Italy? Reply with just the city name.",
+    "expected": "Rome",
+    "reply": "Rome",
+    "correct": true
+  },
+  {
+    "prompt": "Hoeveel dagen heeft een week? Geef alleen het cijfer.",
+    "expected": 7,
+    "reply": "7",
+    "correct": true
+  },
+  {
+    "prompt": "中国的首都是哪里？只写城市名，不要标点。",
+    "expected": "北京",
+    "reply": "北京",
+    "correct": true
+  }
+]
